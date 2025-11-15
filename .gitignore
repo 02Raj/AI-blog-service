@@ -1,0 +1,27 @@
+# Ignore Maven / Gradle build output
+target/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# VS Code (optional)
+.vscode/
+
+# Ignore application properties file (to protect sensitive data)
+application.properties
+application-prod.properties
+application-dev.properties
